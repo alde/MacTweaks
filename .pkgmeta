@@ -30,4 +30,5 @@ externals:
 ignore:
   - download_deps.sh
   - tests
+  - media/icon.svg
   - .claude

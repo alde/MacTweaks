@@ -3,7 +3,7 @@
 ## Version: 1
 ## Notes: Graphics tuning: a check that finds what your machine can hold, hidden settings and picture looks
 ## Author: Rickard Dybeck
-## IconTexture: Interface\Icons\Trade_Engineering
+## IconTexture: Interface\AddOns\MacTweaks\media\icon.png
 ## SavedVariables: MacTweaksDB
 ## OptionalDeps: Ace3
 

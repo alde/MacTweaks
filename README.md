@@ -1,4 +1,8 @@
-# MacTweaks
+<p align="center">
+  <img src="media/icon.svg" width="96" alt="MacTweaks"/>
+</p>
+
+<h1 align="center">MacTweaks</h1>
 
 Graphics tuning for World of Warcraft (retail). It measures what each setting costs on your machine, then picks the best-looking combination that holds your frame rate with room to spare, so the GPU isn't flat out and the fans stay down.
 
