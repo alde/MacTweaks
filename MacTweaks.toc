@@ -1,0 +1,27 @@
+## Interface: 120107
+## Title: MacTweaks
+## Version: 1
+## Notes: Graphics tuning: a check that finds what your machine can hold, hidden settings and picture looks
+## Author: Rickard Dybeck
+## IconTexture: Interface\Icons\Trade_Engineering
+## SavedVariables: MacTweaksDB
+## OptionalDeps: Ace3
+
+## Libs
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\AceAddon-3.0\AceAddon-3.0.lua
+Libs\AceDB-3.0\AceDB-3.0.lua
+Libs\AceEvent-3.0\AceEvent-3.0.lua
+Libs\AceConsole-3.0\AceConsole-3.0.lua
+
+Solver.lua
+Catalogue.lua
+CVars.lua
+Tweaks.lua
+Benchmark.lua
+MacTweaks.lua
+Widgets.lua
+Panel.lua
+Pages.lua
+Progress.lua
